@@ -1,6 +1,7 @@
 ---
 title: Fermi Gas
 number-sections: false
+draft: true
 format:
   revealjs:
     theme: [default, reveal_custom.scss]

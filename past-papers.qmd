@@ -1,5 +1,9 @@
 # Past Papers {.unnumbered}
 
+## 2026 {.unnumbered}
+
+![](past-papers/tqm-2026.pdf){width=640px height=480px}
+
 ## 2025 {.unnumbered}
 
 ![](past-papers/tqm-2025-solutions.pdf){width=640px height=480px}

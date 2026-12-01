@@ -30,7 +30,7 @@ PDFs of lecture notes are now available! See "Other Formats" in the right side b
 
 -->
 
-These are the materials for Theories of Quantum Matter, a Part III Physics course at the University of Cambridge taught in Michaelmas 2026. The materials for previous versions of the course can be found [here](https://austen.uk/courses/). __Note that the material contained in the Appendices is non-examinable__.
+These are the materials for Theories of Quantum Matter, a Part III Physics course at the University of Cambridge taught in Michaelmas 2026. The materials for previous versions of the course can be found [here](https://austen.uk/courses/). __Note that the material contained in the Appendices, as well as in the "Fermi Gas" section, is non-examinable__
 
 The source of these notes is [this GitHub repo](https://github.com/AustenLamacraft/tqm-quarto). If you find a typo, other problem or have any other comment on the material, please [raise an issue](https://github.com/AustenLamacraft/tqm-quarto/issues) there.
 
